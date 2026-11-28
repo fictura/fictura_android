@@ -41,7 +41,7 @@ mavenPublishing {
         name.set("Fictura Android SDK")
         description.set("Fictura for native Android apps: events, server-driven paywalls, placements, experiments, purchases and error reporting.")
         inceptionYear.set("2026")
-        url.set("https://github.com/Apex-Byte-Technologies/fictura_android")
+        url.set("https://github.com/fictura/fictura_android")
         licenses {
             license {
                 name.set("MIT License")
@@ -51,15 +51,15 @@ mavenPublishing {
         }
         developers {
             developer {
-                id.set("apex-byte-technologies")
-                name.set("Apex Byte Technologies")
+                id.set("fictura")
+                name.set("Fictura, Inc.")
                 url.set("https://fictura.co")
             }
         }
         scm {
-            url.set("https://github.com/Apex-Byte-Technologies/fictura_android")
-            connection.set("scm:git:https://github.com/Apex-Byte-Technologies/fictura_android.git")
-            developerConnection.set("scm:git:ssh://git@github.com/Apex-Byte-Technologies/fictura_android.git")
+            url.set("https://github.com/fictura/fictura_android")
+            connection.set("scm:git:https://github.com/fictura/fictura_android.git")
+            developerConnection.set("scm:git:ssh://git@github.com/fictura/fictura_android.git")
         }
     }
 }
